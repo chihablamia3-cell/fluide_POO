@@ -1,9 +1,9 @@
 # Calcul d'écoulement en conduite — POO Python
 
 Modélisation orientée objet de l'écoulement d'un fluide dans une conduite
-circulaire, dans le cadre du cours **Physique Numérique — POO en Python (L3)**.
+circulaire, dans le cadre du cours ** POO en Python (L3)**.
 
-## Concepts POO utilisés (Chapitre 1)
+## Concepts POO utilisés 
 
 - Classes, objets, `__init__`, `self` (section 1.1)
 - Attribut de classe `G = 9.81` (section 1.1.4)
